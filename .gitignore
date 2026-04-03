@@ -1,0 +1,6 @@
+kvstore
+load_test
+client
+data/appendonly.aof
+benchmarks
+.vscode
